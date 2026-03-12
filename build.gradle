@@ -13,6 +13,12 @@ plugins {
 }
 apply plugin: "io.spring.dependency-management"
 
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
 repositories {
     // mavenLocal()
     maven {
@@ -174,7 +180,7 @@ configure(this) {
 
 group = 'org.mifos'
 version = '0.0.0'
-sourceCompatibility = JavaVersion.VERSION_17
+// sourceCompatibility managed by java.toolchain.languageVersion = 21
 def artifactId = 'ph-ee-connector-common'
 def versionNumber = version
 
