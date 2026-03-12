@@ -31,3 +31,21 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### PoC experiment - sub-repo clones (not part of this project) ###
+ph-ee-common-connector/
+ph-ee-connector-ams-mifos/
+ph-ee-connector-channel/
+ph-ee-bulk-processor/
+
+### Research documents (maintained in separate repo) ###
+PHEE_Ecosystem_Technical_Analysis.md
+TODO_Ecosystem_Analysis.md
+PHEE_Breakpoint_Log.md
+PHEE_Dependency_Upgrade_Execution_Plan.md
+GSoC_PHEE_Dependency_Upgrade_Analysis.md
+
+### JVM crash logs ###
+hs_err_pid*.log
+replay_pid*.log
+
